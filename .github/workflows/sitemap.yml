@@ -12,7 +12,7 @@ jobs:
         steps:
             # Step to harden the runner for security purposes
             - name: Harden Runner
-              uses: step-security/harden-runner@46b06cea07f9e64621fdf066ba77ac6915163d43 # v2.22.3
+              uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c # v2.24.1
               with:
                   disable-sudo: true
                   egress-policy: audit
@@ -43,7 +43,7 @@ jobs:
             # Step to create a pull request with the new sitemap
             - name: Create Pull Request with new SiteMap
               id: create_pr
-              uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8.1.1
+              uses: peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77 # v8.1.5
               with:
                   title: "Automated sitemap update"
                   body: >
